@@ -1,0 +1,6 @@
+{
+  "name": "FrameStage",
+  "description": "An original cinema-grade video and reels streaming platform with creator channels, subscriptions, playlists, live comments, and a full monetization studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
